@@ -1,0 +1,39 @@
+{
+  "name": "LearnSpark – Fun Learning Hub",
+  "short_name": "LearnSpark",
+  "description": "Interactive quizzes, stories, puzzles, personal finance and more for students and parents!",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#080f1e",
+  "theme_color": "#080f1e",
+  "orientation": "portrait-primary",
+  "scope": "./",
+  "lang": "en",
+  "categories": ["education", "kids", "finance"],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Browse Questions",
+      "url": "./index.html#browse",
+      "description": "Go to the question browser"
+    },
+    {
+      "name": "Add Content",
+      "url": "./index.html#add",
+      "description": "Add a new question"
+    }
+  ]
+}
